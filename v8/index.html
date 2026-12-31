@@ -1,314 +1,780 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US" xml:lang="en-US" id="q2cf_q-html">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uday Kiran – Resume</title>
-  <style>
-    /* ── Reset ──────────────────────────────────────────────────────── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    /* ── Page shell ─────────────────────────────────────────────────── */
-    body {
-      background: #e8e8e8;
-      font-family: 'Segoe UI', Arial, sans-serif;
-      font-size: 13px;
-      color: #1a1a1a;
-      line-height: 1.5;
-      print-color-adjust: exact;
-      -webkit-print-color-adjust: exact;
-    }
-
-    /* A4 card centred on screen */
-    .page {
-      width: 794px;        /* 210 mm @ 96 dpi */
-      min-height: 1123px;  /* 297 mm @ 96 dpi */
-      margin: 32px auto;
-      background: #fff;
-      padding: 44px 48px 44px 48px;
-      box-shadow: 0 2px 18px rgba(0,0,0,.18);
-    }
-
-    /* ── Header ─────────────────────────────────────────────────────── */
-    .header { text-align: center; margin-bottom: 18px; }
-
-    .header h1 {
-      font-size: 26px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: #111;
-      margin-bottom: 4px;
-    }
-
-    .header .title {
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: #555;
-      margin-bottom: 8px;
-    }
-
-    .contact {
-      font-size: 11.5px;
-      color: #333;
-    }
-    .contact a { color: #333; text-decoration: none; }
-    .contact a:hover { text-decoration: underline; }
-    .contact span { margin: 0 5px; color: #999; }
-
-    /* ── Divider under header ───────────────────────────────────────── */
-    .header-rule {
-      border: none;
-      border-top: 2px solid #111;
-      margin: 14px 0 0;
-    }
-
-    /* ── Section ────────────────────────────────────────────────────── */
-    section { margin-top: 18px; }
-
-    .section-title {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.8px;
-      text-transform: uppercase;
-      color: #111;
-      border-bottom: 1.5px solid #111;
-      padding-bottom: 3px;
-      margin-bottom: 10px;
-    }
-
-    /* ── Summary ────────────────────────────────────────────────────── */
-    .summary p {
-      font-size: 12px;
-      color: #222;
-      text-align: justify;
-    }
-
-    /* ── Skills ─────────────────────────────────────────────────────── */
-    .skills-grid { display: flex; flex-direction: column; gap: 4px; }
-
-    .skill-row {
-      display: flex;
-      font-size: 12px;
-      gap: 0;
-    }
-    .skill-label {
-      font-weight: 600;
-      white-space: nowrap;
-      min-width: 190px;
-      color: #111;
-    }
-    .skill-value { color: #222; flex: 1; }
-
-    /* ── Experience entry ───────────────────────────────────────────── */
-    .job { margin-bottom: 14px; }
-
-    .job-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 1px;
-    }
-
-    .job-company {
-      font-size: 13px;
-      font-weight: 700;
-      color: #111;
-    }
-    .job-company a { color: #111; text-decoration: none; }
-    .job-company a:hover { text-decoration: underline; }
-
-    .job-dates {
-      font-size: 11.5px;
-      color: #555;
-      white-space: nowrap;
-      margin-left: 8px;
-    }
-
-    .job-desc {
-      font-size: 11.5px;
-      color: #555;
-      font-style: italic;
-      margin-bottom: 3px;
-    }
-
-    .job-role {
-      font-size: 12px;
-      font-weight: 600;
-      color: #222;
-      margin-bottom: 4px;
-    }
-
-    .job ul {
-      padding-left: 16px;
-      list-style: disc;
-    }
-
-    .job ul li {
-      font-size: 12px;
-      color: #222;
-      margin-bottom: 3px;
-      text-align: justify;
-    }
-
-    /* ── Education ───────────────────────────────────────────────────── */
-    .edu-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-    .edu-name {
-      font-size: 13px;
-      font-weight: 700;
-      color: #111;
-    }
-    .edu-name a { color: #111; text-decoration: none; }
-    .edu-name a:hover { text-decoration: underline; }
-    .edu-dates { font-size: 11.5px; color: #555; white-space: nowrap; }
-    .edu-degree { font-size: 12px; color: #333; margin-top: 2px; }
-
-    /* ── Print ───────────────────────────────────────────────────────── */
-    @media print {
-      body { background: #fff; }
-      .page {
-        margin: 0;
-        box-shadow: none;
-        width: 100%;
-        padding: 24px 32px;
-      }
-    }
-  </style>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <title>Uday Kiran</title>
+    <link rel="stylesheet" type="text/css" href="./assets/yna2.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/2f678240-0885-11ef-a64f-11fdf80be1d9-yna.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/2f678240-0885-11ef-a64f-11fdf80be1d9-yna-side.min.css">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod.css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(1).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(2).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(3).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(4).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(5).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(6).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(7).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(8).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(9).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(10).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/stylesheet-prod(11).css" media="all">
+    <link rel="stylesheet" type="text/css" href="./assets/1.111.697.min.css">
 </head>
-<body>
-<div class="page">
 
-  <!-- ── Header ──────────────────────────────────────────── -->
-  <header class="header">
-    <h1>Uday Kiran</h1>
-    <div class="title">Senior Software Engineer</div>
-    <div class="contact">
-      <a href="mailto:y.udaykiran96@gmail.com">y.udaykiran96@gmail.com</a>
-      <span>|</span>9491873364
-      <span>|</span>Khammam, India
-      <span>|</span><a href="https://linkedin.com/in/ukr96" target="_blank">linkedin.com/in/ukr96</a>
+<body id="q1zd_q-editor" class="n-mpt-main n-hv-s q1pl_q-download-due-to-premium" n-mpt-product-type="editor"
+    n-mpt-product-subtype="resume-builder" data-q2af_q-status="done" data-nvt-category="editor" data-user-auth=""
+    inject_vt_svd="true" data-q2cf_q-mode="q1zj_q-resume-edit">
+    <div id="q1iv_q-yna-project">
+        <div id="q2cf_q-project" class="n-dark-form" data-qqj_q="false" data-q2cf_q-mode="q1zj_q-resume-edit">
+            <div id="q2cf_q-middle-popup" class="q1zo_q"></div>
+            <div id="q1iu_q" class="q1zj_q-single-doc n-clearfix-after">
+                <div id="qaj_q" class="n-row n-dashboard-component n-clearfix-after">
+                    <div id="q1zf_q-doc-edit">
+                        <div class="q1td_q-page q1yx_q-wrapper qpd_q" data-q1wb_q-show="false" data-q1tr_q="A4"
+                            data-q2cd_q-id="507b9a30-a42e-11ea-b2da-c79c0116e055">
+                            <div class="yna-x-doc-4 q1yx_q q1yx_q-resume" data-q1yy_q-option="roboto"
+                                data-q1yy_q-size="2" data-q1wm_q-varient="2" data-q1wm_q-option="1" data-q1zw_q="mid"
+                                data-q1pu_q="49" data-q1pu_q-rates-left="x-bs-2" data-q1pu_q-rates-right="x-bs-2"
+                                data-q1zm_q-label-hide="false" data-q1tt_q-index="3" data-q1yx_q-index="0"
+                                data-q1sd_q="1715397593415-0" data-cv-resume-has-footer="false">
+                                <div class="q1td_q-sides q1ts_q-box">
+
+                                    <!-- ═══ HEADER ═══════════════════════════════════════════════════ -->
+                                    <div class="x-t-c1 q2dz_q-side-top q2dz_q-side-top-xslot1 q2dz_q-side-top-xslot2"
+                                        data-q1wb_q-style="round">
+                                        <div class="q2dz_q-header">
+                                            <div class="q2cd_q-header-inner">
+                                                <div class="q2dz_q-specific-sub-header q2co_q-sizing q1mk_q-after">
+                                                    <div class="q2dz_q-name-container">
+                                                        <div class="q1vw_q-full-name q1yy_q-size-a q1yy_q-b q2dr_q-wrap-pdf">
+                                                            Uday Kiran</div>
+                                                        <div class="q1zl_q-title">
+                                                            <div class="yna-section-title yna-section-title q1pm_q q1ti_q-basic q1pm_q-simple"
+                                                                data-q1nr_q="title1591033775501" data-q1iz_q="title">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer"
+                                                                    data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="title-desc"
+                                                                            class="q1yy_q-size-c q1yy_q-b q1vw_q x-t-c1-color q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                            Senior Software Engineer</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="q1zl_q-summary">
+                                                        <div class="yna-section-summary q1pm_q q1ti_q-basic q1pm_q-simple"
+                                                            data-q1nr_q="summary1591033781061" data-q1iz_q="summary">
+                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-outer"
+                                                                data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                    <div data-q1vw_q="summary-desc"
+                                                                        class="q1vw_q q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                        Senior Software Engineer with 8+ years of experience building scalable backend systems, distributed microservices, and cloud-native applications across Fintech, Cloud Security, and Agritech. Proficient in Golang, Node.js, TypeScript, AWS, and system design, with a strong foundation in API development, data processing, database optimization, and production reliability. Experienced in AI-assisted software development over the past year, integrating AI skills into the SDLC for code generation, debugging, code analysis, and development productivity.</div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Contact bar -->
+                                        <div class="q1zl_q-contact x-t-c1-darker q2dz_q-full-width">
+                                            <div class="yna-section-contact q1pm_q q1pm_q-simple" data-q1iz_q="contact"
+                                                data-q1qb_q-groups="false">
+                                                <div class="q2dp_q-group">
+                                                    <div class="q2dz_q-contact" data-q1vw_q-name="email">
+                                                        <div class="q1za_q-contact-holder x-t-c1-color">
+                                                            <div class="q1za_q-contact"
+                                                                style="background-image: url(&quot;assets/icons/email.svg&quot;);">
+                                                            </div>
+                                                        </div>
+                                                        <a data-novo-x-href="mailto:y.udaykiran96@gmail.com"
+                                                            class="q1vw_q-contact q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf">y.udaykiran96@gmail.com</a>
+                                                    </div>
+                                                    <div class="q2dz_q-contact" data-q1vw_q-name="phone">
+                                                        <div class="q1za_q-contact-holder x-t-c1-color">
+                                                            <div class="q1za_q-contact"
+                                                                style="background-image: url(&quot;assets/icons/phone.svg&quot;);">
+                                                            </div>
+                                                        </div>
+                                                        <a class="q1vw_q-contact q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf">9491873364</a>
+                                                    </div>
+                                                </div>
+                                                <div class="q2dp_q-group">
+                                                    <div class="q2dz_q-contact" data-q1vw_q-name="address_mask">
+                                                        <div class="q1za_q-contact-holder x-t-c1-color">
+                                                            <div class="q1za_q-contact"
+                                                                style="background-image: url(&quot;assets/icons/location.svg&quot;);">
+                                                            </div>
+                                                        </div>
+                                                        <a class="q1vw_q-contact q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf">Khammam, India</a>
+                                                    </div>
+                                                    <div class="q2dz_q-contact" data-q1vw_q-name="linkedin">
+                                                        <div class="q1za_q-contact-holder x-t-c1-color">
+                                                            <div class="q1za_q-contact"
+                                                                style="background-image: url(&quot;assets/icons/linkedin.svg&quot;);">
+                                                            </div>
+                                                        </div>
+                                                        <a data-novo-x-href="https://linkedin.com/in/ukr96"
+                                                            class="q1vw_q-contact q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf">linkedin.com/in/ukr96</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div><!-- /header -->
+
+                                    <!-- ═══ LEFT COLUMN (xslot1) — Technical Skills ══════════════════ -->
+                                    <div class="xslot1 xslot1-doc" data-q1mq_q-level="15">
+
+                                        <!-- Technical Skills -->
+                                        <div class="yna-section-tech q1pm_q q2ch_q-small q1fs_q" data-q1pm_q-index="0"
+                                            data-q1fw_q="1" data-q1iz_q="tech">
+                                            <div class="q2dz_q-section-header q1mk_q-after">
+                                                <div class="q1pm_q-header-holder q1mk_q-after">
+                                                    <div class="x-t-c2-border q1mk_q-after q1ts_q-box">
+                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer"
+                                                            data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                <div data-q1vw_q="tech-lbl"
+                                                                    class="q1vw_q q1vw_q-label q1yy_q-size-b q1yy_q-a x-t-c1-color q2dr_q-wrap-pdf q1vw_q-label">
+                                                                    Technical Skills</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="q1fs_q">
+
+                                                <!-- Languages -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-0 q2dp_q" data-q2dp_q-index="0">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">Languages</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                                Golang, Node.js, TypeScript, Java, SQL, PL/SQL.</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Frameworks & ORM -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-1 q2dp_q" data-q2dp_q-index="1">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">Frameworks &amp; ORM</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q1vw_q-mandatory">
+                                                                                GRPC, Echo, Gin, GORM, NestJS, Express, Sequelize, Spring Boot, Serverless</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Architectures -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-2 q2dp_q" data-q2dp_q-index="2">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">Architectures</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                                Microservices, Monolithic Systems, State Machines, Real-Time Transaction Processing</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Databases -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-3 q2dp_q" data-q2dp_q-index="3">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">Databases</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                                PostgreSQL, MongoDB, DynamoDB, Redis, Neo4j, Elasticsearch</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- AWS Cloud -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-4 q2dp_q" data-q2dp_q-index="4">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">AWS Cloud</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q1vw_q-mandatory">
+                                                                                API Gateway, Lambda, ECS, ECR, EKS, EC2, S3, SES, SNS, SQS, CloudWatch, Kinesis, CloudFront, Route 53</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- Observability -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-5 q2dp_q" data-q2dp_q-index="5">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">Observability</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                                Elastic Stack, Elasticsearch, APM, Kibana</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                                <!-- CI/CD & Infra -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-tech-6 q2dp_q" data-q2dp_q-index="6">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-header q1td_q-el-name-period">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="tech-x_vs-name"
+                                                                            class="q1vw_q-el q1yy_q-size-e q1yy_q-a q2dr_q-wrap-pdf q1vw_q-mandatory">CI/CD &amp; Infra</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-sub-content">
+                                                                <div class="q2dz_q-el-sub-content-child">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="tech-x_vs-desc"
+                                                                                class="q1vw_q-el q1yy_q-size-e q1yy_q-b q2dr_q-wrap-pdf q1vw_q-mandatory">
+                                                                                Jenkins, Docker, Kubernetes, Ansible, Terraform</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div><!-- /tech -->
+
+                                    </div><!-- /xslot1 -->
+
+                                    <!-- ═══ RIGHT COLUMN (xslot2) — Experience + Education ════════════ -->
+                                    <div class="xslot2 xslot2-doc" data-q1mq_q-level="0">
+
+                                        <!-- Work Experience -->
+                                        <div class="yna-section-work q1pm_q q2ch_q-big q1fs_q" data-q1pm_q-index="0"
+                                            data-q1fw_q="1" data-q2dr_q-el-list-el-row="1" data-q1iz_q="work">
+                                            <div class="q2dz_q-section-header q1mk_q-after">
+                                                <div class="q1pm_q-header-holder q1mk_q-after">
+                                                    <div class="x-t-c2-border q1mk_q-after q1ts_q-box">
+                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                <div data-q1vw_q="work-lbl"
+                                                                    class="q1vw_q q1vw_q-label q1yy_q-size-b q1yy_q-a x-t-c1-color q1vw_q-label">
+                                                                    Experience</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="q1fs_q">
+
+                                                <!-- Aqua Security -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-work-0 q2dp_q" data-q2dp_q-index="0">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-role">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-role"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-a q1vw_q-mandatory">
+                                                                            Senior Software Engineer</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-place">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-place"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-b q1vw_q-mandatory">
+                                                                            Aqua Security Software Pvt. Ltd.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q1td_q-el-period q1zc_q-component">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-period"
+                                                                            class="q1yy_q-size-f q1yy_q-c x-t-c1-color q1vw_q-el-period x-t-c1-color q2dr_q-wrap-pdf q1vw_q-el q1vw_q-inline-block">
+                                                                            08/2024&nbsp;-&nbsp;Present<div class="yna-q2cd_q-just-visual q1zn_q-just-white">,&nbsp;</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q2dz_q-loc-right q2dz_q-el-loc">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="work-x_vs-loc"
+                                                                                class="q1vw_q-el q1yy_q-size-f q1yy_q-c x-t-c1-color">
+                                                                                aquasec.com</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-desc">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-desc"
+                                                                            class="q1vw_q-el q1yy_q-size-f q1yy_q-c q1zn_q-field-grey">
+                                                                            Cloud-native protection platform that secures Containers, Kubernetes, and Serverless workloads from code to production.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-list">
+                                                                <div class="q2dz_q-el-header">
+                                                                    <div class="q1mk_q-after q1ts_q-box">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                <div data-q1vw_q="work-x_vs-lbl_list"
+                                                                                    class="q1yy_q-size-f q1yy_q-c q1vw_q-el q1vw_q-label x-t-c1-color q1vw_q-label">
+                                                                                    ACHIEVEMENTS</div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q1zm_q q1yy_q-b">
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-0-list-0 q1zm_q-el" data-q1zm_q-el-index="0">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content">
+                                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                        <div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">
+                                                                                            Improved production reliability by stabilizing legacy systems, resolving critical failure scenarios, and enhancing end-to-end workflow success rates.</div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-0-list-1 q1zm_q-el" data-q1zm_q-el-index="1">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content">
+                                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                        <div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">
+                                                                                            Strengthened observability across B2B self-hosted solutions by implementing robust logging, monitoring, and diagnostic capabilities to accelerate troubleshooting and incident resolution.</div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-0-list-2 q1zm_q-el" data-q1zm_q-el-index="2">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content">
+                                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                        <div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">
+                                                                                            Developed CI/CD integration plugins for Aqua products, simplifying customer onboarding and enabling seamless integration across diverse deployment platforms.</div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-0-list-3 q1zm_q-el" data-q1zm_q-el-index="3">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content">
+                                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                        <div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">
+                                                                                            Modernized legacy capabilities into a resilient, fault-tolerant platform, improving service availability, strengthening system stability, and reducing production failures.</div>
+                                                                                    </div>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div><!-- /aqua -->
+
+                                                <!-- NIUM -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-work-1 q2dp_q" data-q2dp_q-index="1">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-role">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-role"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-a q1vw_q-mandatory">
+                                                                            Senior SDE</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-place">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-place"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-b q1vw_q-mandatory">
+                                                                            NIUM India Pvt. Ltd.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q1td_q-el-period q1zc_q-component">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-period"
+                                                                            class="q1yy_q-size-f q1yy_q-c x-t-c1-color q1vw_q-el-period x-t-c1-color q2dr_q-wrap-pdf q1vw_q-el q1vw_q-inline-block">
+                                                                            03/2021&nbsp;-&nbsp;07/2024<div class="yna-q2cd_q-just-visual q1zn_q-just-white">,&nbsp;</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q2dz_q-loc-right q2dz_q-el-loc">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="work-x_vs-loc"
+                                                                                class="q1vw_q-el q1yy_q-size-f q1yy_q-c x-t-c1-color">
+                                                                                nium.com</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-desc">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-desc"
+                                                                            class="q1vw_q-el q1yy_q-size-f q1yy_q-c q1zn_q-field-grey">
+                                                                            Fintech platform supporting global real-time payments; Instarem is its B2C and B2B payments product.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-list">
+                                                                <div class="q2dz_q-el-header">
+                                                                    <div class="q1mk_q-after q1ts_q-box">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                <div data-q1vw_q="work-x_vs-lbl_list"
+                                                                                    class="q1yy_q-size-f q1yy_q-c q1vw_q-el q1vw_q-label x-t-c1-color q1vw_q-label">
+                                                                                    ACHIEVEMENTS</div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q1zm_q q1yy_q-b">
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-0 q1zm_q-el" data-q1zm_q-el-index="0">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Delivered revenue-generating backend features using Node.js and TypeScript, enabling end-to-end real-time payment processing across B2C and B2B platforms.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-1 q1zm_q-el" data-q1zm_q-el-index="1">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Migrated Node.js services to Golang, reducing memory consumption by 80% and improving performance by 2x.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-2 q1zm_q-el" data-q1zm_q-el-index="2">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Designed a state-machine-driven onboarding workflow, contributing to 30% growth in application customers.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-3 q1zm_q-el" data-q1zm_q-el-index="3">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Integrated country-specific eKYC systems and developed resilient customer verification workflows to support regulatory compliance.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-4 q1zm_q-el" data-q1zm_q-el-index="4">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Built scalable AWS microservices and implemented SRE, CI/CD, and observability practices to improve production reliability and maintainability.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-5 q1zm_q-el" data-q1zm_q-el-index="5">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Optimized SQL/PL/SQL queries and PostgreSQL performance, reducing API latency and database load; implemented MongoDB-based dynamic configuration and Flagsmith feature flags.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-1-list-6 q1zm_q-el" data-q1zm_q-el-index="6">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Developed FX configuration and transaction reconciliation capabilities with compliance validations, supporting secure payment workflows from customer onboarding to beneficiary payouts.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div><!-- /nium -->
+
+                                                <!-- Vasudhaika -->
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-work-2 q2dp_q" data-q2dp_q-index="2">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-role">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-role"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-a q1vw_q-mandatory">
+                                                                            Software Design Engineer</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-place">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-place"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-b q1vw_q-mandatory">
+                                                                            Vasudhaika Software Pvt. Ltd.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q1td_q-el-period q1zc_q-component">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-period"
+                                                                            class="q1yy_q-size-f q1yy_q-c x-t-c1-color q1vw_q-el-period x-t-c1-color q2dr_q-wrap-pdf q1vw_q-el q1vw_q-inline-block">
+                                                                            04/2018&nbsp;-&nbsp;03/2021<div class="yna-q2cd_q-just-visual q1zn_q-just-white">,&nbsp;</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q2dz_q-loc-right q2dz_q-el-loc">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="work-x_vs-loc"
+                                                                                class="q1vw_q-el q1yy_q-size-f q1yy_q-c x-t-c1-color">
+                                                                                kalgudi.com</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-desc">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="work-x_vs-desc"
+                                                                            class="q1vw_q-el q1yy_q-size-f q1yy_q-c q1zn_q-field-grey">
+                                                                            Agritech company delivering customized white-label B2C and B2B business platforms through the Kalgudi product.</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-list">
+                                                                <div class="q2dz_q-el-header">
+                                                                    <div class="q1mk_q-after q1ts_q-box">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                                <div data-q1vw_q="work-x_vs-lbl_list"
+                                                                                    class="q1yy_q-size-f q1yy_q-c q1vw_q-el q1vw_q-label x-t-c1-color q1vw_q-label">
+                                                                                    ACHIEVEMENTS</div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q1zm_q q1yy_q-b">
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-2-list-0 q1zm_q-el" data-q1zm_q-el-index="0">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Migrated a Java monolith to Node.js/TypeScript microservices, improving modularity, scalability, and maintainability.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-2-list-1 q1zm_q-el" data-q1zm_q-el-index="1">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Developed and published a private npm library and reusable microservice components, standardizing integrations across teams.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-2-list-2 q1zm_q-el" data-q1zm_q-el-index="2">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Optimized backend data access using graph databases and Elasticsearch, enabling efficient graph queries and product search functionality.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-2-list-3 q1zm_q-el" data-q1zm_q-el-index="3">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Built and scaled AWS infrastructure and implemented CI/CD pipelines aligned with Agile delivery to improve deployment reliability.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="q2dz_q-group">
+                                                                        <div class="yna-list-el-work-2-list-4 q1zm_q-el" data-q1zm_q-el-index="4">
+                                                                            <div class="q1td_q-list-item-bullet" style="background-image: url(&quot;assets/icons/b-1.svg&quot;);"></div>
+                                                                            <div class="q2dz_q-el-sub-content"><div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="true"><div class="q2cg_q q1iv_q-field q1iv_q-field-inner"><div data-q1vw_q="work-x_vs-list-x_vs" class="q1vw_q-el q1yy_q-size-e">Delivered end-to-end admin dashboards, analytics, product configuration, and real-time chat using Node.js, TypeScript, and Firebase; onboarded junior and experienced engineers.</div></div></div></div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div><!-- /vasudhaika -->
+
+                                            </div>
+                                        </div><!-- /work -->
+
+                                        <!-- Education -->
+                                        <div class="yna-section-edu q1pm_q q2ch_q-big q1fs_q" data-q1pm_q-index="1"
+                                            data-q1fw_q="1" data-q2dr_q-el-list-el-row="1" data-q1iz_q="edu">
+                                            <div class="q2dz_q-section-header q1mk_q-after">
+                                                <div class="q1pm_q-header-holder q1mk_q-after">
+                                                    <div class="x-t-c2-border q1mk_q-after q1ts_q-box">
+                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                            <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                <div data-q1vw_q="edu-lbl"
+                                                                    class="q1vw_q q1vw_q-label q1yy_q-size-b q1yy_q-a x-t-c1-color q1vw_q-label">
+                                                                    Education</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="q1fs_q">
+                                                <div class="q2dp_q-group">
+                                                    <div class="yna-el-edu-0 q2dp_q" data-q2dp_q-index="0">
+                                                        <div class="q2dz_q-el-content">
+                                                            <div class="q2dz_q-el-role">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="edu-x_vs-role"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-a q1vw_q-mandatory">
+                                                                            Bachelor of Technology</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q2dz_q-el-place">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="edu-x_vs-place"
+                                                                            class="q1vw_q-el q1yy_q-size-c q1yy_q-b q1vw_q-mandatory">
+                                                                            GITAM University</div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="q1td_q-el-period q1zc_q-component">
+                                                                <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                        <div data-q1vw_q="edu-x_vs-period"
+                                                                            class="q1yy_q-size-f q1yy_q-c x-t-c1-color q1vw_q-el-period x-t-c1-color q2dr_q-wrap-pdf q1vw_q-el q1vw_q-inline-block">
+                                                                            06/2013&nbsp;-&nbsp;05/2017<div class="yna-q2cd_q-just-visual q1zn_q-just-white">,&nbsp;</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="q2dz_q-loc-right q2dz_q-el-loc">
+                                                                    <div class="q2cg_q q1iv_q-field q1iv_q-field-outer" data-novo-align="" data-q2bm_q-text-enabled="false">
+                                                                        <div class="q2cg_q q1iv_q-field q1iv_q-field-inner">
+                                                                            <div data-q1vw_q="edu-x_vs-loc"
+                                                                                class="q1vw_q-el q1yy_q-size-f q1yy_q-c x-t-c1-color">
+                                                                                Electronics &amp; Communication Engineering</div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div><!-- /edu -->
+
+                                    </div><!-- /xslot2 -->
+
+                                </div><!-- /sides -->
+                            </div>
+                        </div>
+                        <div class="cv-resume-footer">
+                            <div class="q2cd_q-page-no">
+                                <div class="q1yy_q-size-e q1yy_q-c">Page 1 of 1</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-    <hr class="header-rule">
-  </header>
-
-  <!-- ── Summary ─────────────────────────────────────────── -->
-  <section class="summary">
-    <div class="section-title">Summary</div>
-    <p>Senior Software Engineer with 8+ years of experience building scalable backend systems, distributed microservices, and cloud-native
-    applications across Fintech, Cloud Security, and Agritech. Proficient in Golang, Node.js, TypeScript, AWS, and system design, with a
-    strong foundation in API development, data processing, database optimization, and production reliability. Experienced in AI-assisted
-    software development over the past year, integrating AI skills into the SDLC for code generation, debugging, code analysis, and
-    development productivity.</p>
-  </section>
-
-  <!-- ── Technical Skills ────────────────────────────────── -->
-  <section>
-    <div class="section-title">Technical Skills</div>
-    <div class="skills-grid">
-      <div class="skill-row">
-        <span class="skill-label">Languages:</span>
-        <span class="skill-value">Golang, Node.js, TypeScript, Java, SQL, PL/SQL.</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Frameworks &amp; ORM:</span>
-        <span class="skill-value">GRPC, Echo, Gin, GORM, NestJS, Express, Sequelize, Spring Boot, Serverless</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Architectures:</span>
-        <span class="skill-value">Microservices, Monolithic Systems, State Machines, Real-Time Transaction Processing</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Databases:</span>
-        <span class="skill-value">PostgreSQL, MongoDB, DynamoDB, Redis, Neo4j, Elasticsearch</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">AWS Cloud:</span>
-        <span class="skill-value">API Gateway, Lambda, ECS, ECR, EKS, EC2, S3, SES, SNS, SQS, CloudWatch, Kinesis, CloudFront, Route 53</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">Observability:</span>
-        <span class="skill-value">Elastic Stack, Elasticsearch, APM, Kibana</span>
-      </div>
-      <div class="skill-row">
-        <span class="skill-label">CI/CD &amp; Infra:</span>
-        <span class="skill-value">Jenkins, Docker, Kubernetes, Ansible, Terraform</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Experience ───────────────────────────────────────── -->
-  <section>
-    <div class="section-title">Experience</div>
-
-    <!-- Aqua Security -->
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company"><a href="https://aquasec.com" target="_blank">Aqua Security Software Pvt. Ltd. (aquasec.com)</a></span>
-        <span class="job-dates">August 2024 – Present</span>
-      </div>
-      <div class="job-desc">Cloud-native protection platform that secures Containers, Kubernetes, and Serverless workloads from code to production.</div>
-      <div class="job-role">Senior Software Engineer</div>
-      <ul>
-        <li>Improved production reliability by stabilizing legacy systems, resolving critical failure scenarios, and enhancing end-to-end workflow success rates.</li>
-        <li>Strengthened observability across B2B self-hosted solutions by implementing robust logging, monitoring, and diagnostic capabilities to accelerate troubleshooting and incident resolution.</li>
-        <li>Developed CI/CD integration plugins for Aqua products, simplifying customer onboarding and enabling seamless integration across diverse deployment platforms.</li>
-        <li>Modernized legacy capabilities into a resilient, fault-tolerant platform, improving service availability, strengthening system stability, and reducing production failures.</li>
-      </ul>
-    </div>
-
-    <!-- NIUM -->
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company"><a href="https://nium.com" target="_blank">NIUM India Pvt. Ltd. (nium.com)</a></span>
-        <span class="job-dates">March 2021 – July 2024</span>
-      </div>
-      <div class="job-desc">Fintech platform supporting global real-time payments; Instarem is its B2C and B2B payments product.</div>
-      <div class="job-role">Senior SDE</div>
-      <ul>
-        <li>Delivered revenue-generating backend features using Node.js and TypeScript, enabling end-to-end real-time payment processing across B2C and B2B platforms.</li>
-        <li>Migrated Node.js services to Golang, reducing memory consumption by 80% and improving performance by 2x.</li>
-        <li>Designed a state-machine-driven onboarding workflow, contributing to 30% growth in application customers.</li>
-        <li>Integrated country-specific eKYC systems and developed resilient customer verification workflows to support regulatory compliance.</li>
-        <li>Built scalable AWS microservices and implemented SRE, CI/CD, and observability practices to improve production reliability and maintainability.</li>
-        <li>Optimized SQL/PL/SQL queries and PostgreSQL performance, reducing API latency and database load; implemented MongoDB-based dynamic configuration and Flagsmith feature flags.</li>
-        <li>Developed FX configuration and transaction reconciliation capabilities with compliance validations, supporting secure payment workflows from customer onboarding to beneficiary payouts.</li>
-      </ul>
-    </div>
-
-    <!-- Vasudhaika -->
-    <div class="job">
-      <div class="job-header">
-        <span class="job-company"><a href="https://kalgudi.com" target="_blank">Vasudhaika Software Pvt. Ltd. (kalgudi.com)</a></span>
-        <span class="job-dates">April 2018 – March 2021</span>
-      </div>
-      <div class="job-desc">Agritech company delivering customized white-label B2C and B2B business platforms through the Kalgudi product.</div>
-      <div class="job-role">Software Design Engineer</div>
-      <ul>
-        <li>Migrated a Java monolith to Node.js/TypeScript microservices, improving modularity, scalability, and maintainability.</li>
-        <li>Developed and published a private npm library and reusable microservice components, standardizing integrations across teams.</li>
-        <li>Optimized backend data access using graph databases and Elasticsearch, enabling efficient graph queries and product search functionality.</li>
-        <li>Built and scaled AWS infrastructure and implemented CI/CD pipelines aligned with Agile delivery to improve deployment reliability.</li>
-        <li>Delivered end-to-end admin dashboards, analytics, product configuration, and real-time chat using Node.js, TypeScript, and Firebase; onboarded junior and experienced engineers.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ── Education ─────────────────────────────────────────── -->
-  <section>
-    <div class="section-title">Education</div>
-    <div class="edu-header">
-      <span class="edu-name"><a href="https://gitam.edu" target="_blank">GITAM University (gitam.edu)</a></span>
-      <span class="edu-dates">June 2013 – May 2017</span>
-    </div>
-    <div class="edu-degree">Bachelor of Technology, Electronics &amp; Communication Engineering</div>
-  </section>
-
-</div>
 </body>
 </html>
