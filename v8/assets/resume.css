@@ -12,7 +12,7 @@ body {
   print-color-adjust: exact;
 }
 
-/* A4 card centred on screen, same proportions as the PDF */
+/* A4 card centred on screen */
 .page {
   width: 210mm;
   min-height: 297mm;
@@ -20,14 +20,120 @@ body {
   background: #fff;
   padding: 18mm 16mm 16mm 16mm;
   box-shadow: 0 2px 20px rgba(0,0,0,.18);
+  position: relative;
 }
 
-/* ── Header ────────────────────────────────────────────────────────── */
+/* ── Toolbar (view mode) ────────────────────────────────────────────── */
+.toolbar {
+  position: fixed;
+  top: 18px;
+  right: 24px;
+  display: flex;
+  gap: 10px;
+  z-index: 100;
+}
+.toolbar a,
+.toolbar button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1.5px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,.15);
+  cursor: pointer;
+  color: #333;
+  text-decoration: none;
+  transition: background .15s, box-shadow .15s;
+}
+.toolbar a:hover,
+.toolbar button:hover {
+  background: #f0f4ff;
+  box-shadow: 0 3px 12px rgba(0,0,0,.22);
+  color: #0057d9;
+  border-color: #0057d9;
+}
+.toolbar svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ── Edit-page action bar ───────────────────────────────────────────── */
+.edit-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 52px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  z-index: 200;
+  box-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+.edit-bar .edit-bar-title {
+  color: #cbd5e1;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  letter-spacing: .5px;
+}
+.edit-bar .edit-bar-actions {
+  display: flex;
+  gap: 10px;
+}
+.edit-bar button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 18px;
+  border-radius: 6px;
+  border: none;
+  font-size: 13px;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background .15s;
+}
+.btn-save {
+  background: #2563eb;
+  color: #fff;
+}
+.btn-save:hover { background: #1d4ed8; }
+.btn-download {
+  background: #16a34a;
+  color: #fff;
+}
+.btn-download:hover { background: #15803d; }
+.btn-cancel {
+  background: #475569;
+  color: #fff;
+}
+.btn-cancel:hover { background: #334155; }
+.edit-bar button svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* edit mode: body offset for action bar */
+body.edit-mode {
+  padding-top: 60px;
+}
+
+/* ── Contenteditable highlights ────────────────────────────────────── */
+body.edit-mode [contenteditable] {
+  outline: none;
+  border-radius: 2px;
+  transition: background .12s;
+}
+body.edit-mode [contenteditable]:hover {
+  background: #f0f7ff;
+}
+body.edit-mode [contenteditable]:focus {
+  background: #e8f0fe;
+  outline: 1.5px solid #2563eb;
+}
+
+/* ── Header ─────────────────────────────────────────────────────────── */
 header {
   text-align: center;
   margin-bottom: 10pt;
 }
-
 header h1 {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 20pt;
@@ -37,7 +143,6 @@ header h1 {
   color: #000;
   margin-bottom: 2pt;
 }
-
 header .job-title {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 9pt;
@@ -47,7 +152,6 @@ header .job-title {
   color: #333;
   margin-bottom: 5pt;
 }
-
 header .contact {
   font-size: 9pt;
   color: #000;
@@ -56,7 +160,7 @@ header .contact a   { color: #000; text-decoration: none; }
 header .contact a:hover { text-decoration: underline; }
 header .sep         { margin: 0 5px; color: #777; }
 
-/* ── Sections ──────────────────────────────────────────────────────── */
+/* ── Sections ───────────────────────────────────────────────────────── */
 section { margin-top: 11pt; }
 
 h2 {
@@ -71,13 +175,12 @@ h2 {
   margin-bottom: 7pt;
 }
 
-/* ── Summary ───────────────────────────────────────────────────────── */
 section p {
   font-size: 10pt;
   text-align: justify;
 }
 
-/* ── Skills table ──────────────────────────────────────────────────── */
+/* ── Skills table ────────────────────────────────────────────────────── */
 table.skills {
   width: 100%;
   border-collapse: collapse;
@@ -89,10 +192,10 @@ td.sk-label {
   font-weight: 700;
   white-space: nowrap;
   padding-right: 6pt;
-  width: 1%;          /* shrink to content */
+  width: 1%;
 }
 
-/* ── Job entries ───────────────────────────────────────────────────── */
+/* ── Job entries ─────────────────────────────────────────────────────── */
 .job { margin-bottom: 9pt; }
 
 .job-header {
@@ -101,19 +204,9 @@ td.sk-label {
   align-items: baseline;
   font-size: 10.5pt;
 }
-.job-header .company {
-  font-weight: 700;
-  color: #000;
-}
-.job-header .url {
-  font-weight: 400;
-}
-.job-header .dates {
-  font-size: 10pt;
-  color: #000;
-  white-space: nowrap;
-  margin-left: 8pt;
-}
+.job-header .company { font-weight: 700; color: #000; }
+.job-header .url     { font-weight: 400; }
+.job-header .dates   { font-size: 10pt; color: #000; white-space: nowrap; margin-left: 8pt; }
 
 .job-desc {
   font-size: 9.5pt;
@@ -141,13 +234,19 @@ td.sk-label {
   text-align: justify;
 }
 
-/* ── Print ─────────────────────────────────────────────────────────── */
+/* ── Print ───────────────────────────────────────────────────────────── */
 @media print {
-  body { background: #fff; }
+  .toolbar, .edit-bar { display: none !important; }
+  body { background: #fff; padding-top: 0 !important; }
   .page {
     margin: 0;
     box-shadow: none;
     width: 100%;
     padding: 15mm 14mm;
+  }
+  body.edit-mode [contenteditable]:focus,
+  body.edit-mode [contenteditable]:hover {
+    background: transparent !important;
+    outline: none !important;
   }
 }

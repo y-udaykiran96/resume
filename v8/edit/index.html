@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit Resume – Uday Kiran</title>
+  <link rel="stylesheet" href="../assets/resume.css">
+</head>
+<body class="edit-mode">
+
+<!-- ── Action bar ───────────────────────────────────────────────────── -->
+<div class="edit-bar">
+  <span class="edit-bar-title">✏️ &nbsp;Editing Resume — click any text to edit</span>
+  <div class="edit-bar-actions">
+    <button class="btn-cancel" onclick="cancelEdit()">
+      <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      Cancel
+    </button>
+    <button class="btn-download" onclick="downloadPDF()">
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Download PDF
+    </button>
+    <button class="btn-save" onclick="saveEdit()">
+      <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+      Save
+    </button>
+  </div>
+</div>
+
+<!-- ── Editable Resume ──────────────────────────────────────────────── -->
+<div class="page" id="resume-root">
+
+  <header>
+    <h1 contenteditable="true" spellcheck="false">UDAY KIRAN</h1>
+    <p class="job-title" contenteditable="true" spellcheck="false">SENIOR SOFTWARE ENGINEER</p>
+    <p class="contact" contenteditable="true" spellcheck="false">
+      <a href="mailto:y.udaykiran96@gmail.com">y.udaykiran96@gmail.com</a>
+      <span class="sep">|</span>9491873364
+      <span class="sep">|</span>Khammam, India
+      <span class="sep">|</span><a href="https://linkedin.com/in/ukr96" target="_blank">linkedin.com/in/ukr96</a>
+    </p>
+  </header>
+
+  <section>
+    <h2 contenteditable="true" spellcheck="false">SUMMARY</h2>
+    <p contenteditable="true" spellcheck="false">Senior Software Engineer with 8+ years of experience building scalable backend systems, distributed microservices, and cloud-native
+    applications across Fintech, Cloud Security, and Agritech. Proficient in Golang, Node.js, TypeScript, AWS, and system design, with a
+    strong foundation in API development, data processing, database optimization, and production reliability. Experienced in AI-assisted
+    software development over the past year, integrating AI skills into the SDLC for code generation, debugging, code analysis, and
+    development productivity.</p>
+  </section>
+
+  <section>
+    <h2 contenteditable="true" spellcheck="false">TECHNICAL SKILLS</h2>
+    <table class="skills">
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">Languages:</td>
+        <td contenteditable="true" spellcheck="false">Golang, Node.js, TypeScript, Java, SQL, PL/SQL.</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">Frameworks &amp; ORM:</td>
+        <td contenteditable="true" spellcheck="false">GRPC, Echo, Gin, GORM, NestJS, Express, Sequelize, Spring Boot, Serverless</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">Architectures:</td>
+        <td contenteditable="true" spellcheck="false">Microservices, Monolithic Systems, State Machines, Real-Time Transaction Processing</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">Databases:</td>
+        <td contenteditable="true" spellcheck="false">PostgreSQL, MongoDB, DynamoDB, Redis, Neo4j, Elasticsearch</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">AWS Cloud:</td>
+        <td contenteditable="true" spellcheck="false">API Gateway, Lambda, ECS, ECR, EKS, EC2, S3, SES, SNS, SQS, CloudWatch, Kinesis, CloudFront, Route 53</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">Observability:</td>
+        <td contenteditable="true" spellcheck="false">Elastic Stack, Elasticsearch, APM, Kibana</td>
+      </tr>
+      <tr>
+        <td class="sk-label" contenteditable="true" spellcheck="false">CI/CD &amp; Infra:</td>
+        <td contenteditable="true" spellcheck="false">Jenkins, Docker, Kubernetes, Ansible, Terraform</td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2 contenteditable="true" spellcheck="false">EXPERIENCE</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="company" contenteditable="true" spellcheck="false">Aqua Security Software Pvt. Ltd. <span class="url">(aquasec.com)</span></span>
+        <span class="dates" contenteditable="true" spellcheck="false">August 2024 – Present</span>
+      </div>
+      <p class="job-desc" contenteditable="true" spellcheck="false">Cloud-native protection platform that secures Containers, Kubernetes, and Serverless workloads from code to production.</p>
+      <p class="role" contenteditable="true" spellcheck="false">Senior Software Engineer</p>
+      <ul>
+        <li contenteditable="true" spellcheck="false">Improved production reliability by stabilizing legacy systems, resolving critical failure scenarios, and enhancing end-to-end workflow success rates.</li>
+        <li contenteditable="true" spellcheck="false">Strengthened observability across B2B self-hosted solutions by implementing robust logging, monitoring, and diagnostic capabilities to accelerate troubleshooting and incident resolution.</li>
+        <li contenteditable="true" spellcheck="false">Developed CI/CD integration plugins for Aqua products, simplifying customer onboarding and enabling seamless integration across diverse deployment platforms.</li>
+        <li contenteditable="true" spellcheck="false">Modernized legacy capabilities into a resilient, fault-tolerant platform, improving service availability, strengthening system stability, and reducing production failures.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="company" contenteditable="true" spellcheck="false">NIUM India Pvt. Ltd. <span class="url">(nium.com)</span></span>
+        <span class="dates" contenteditable="true" spellcheck="false">March 2021 – July 2024</span>
+      </div>
+      <p class="job-desc" contenteditable="true" spellcheck="false">Fintech platform supporting global real-time payments; Instarem is its B2C and B2B payments product.</p>
+      <p class="role" contenteditable="true" spellcheck="false">Senior SDE</p>
+      <ul>
+        <li contenteditable="true" spellcheck="false">Delivered revenue-generating backend features using Node.js and TypeScript, enabling end-to-end real-time payment processing across B2C and B2B platforms.</li>
+        <li contenteditable="true" spellcheck="false">Migrated Node.js services to Golang, reducing memory consumption by 80% and improving performance by 2x.</li>
+        <li contenteditable="true" spellcheck="false">Designed a state-machine-driven onboarding workflow, contributing to 30% growth in application customers.</li>
+        <li contenteditable="true" spellcheck="false">Integrated country-specific eKYC systems and developed resilient customer verification workflows to support regulatory compliance.</li>
+        <li contenteditable="true" spellcheck="false">Built scalable AWS microservices and implemented SRE, CI/CD, and observability practices to improve production reliability and maintainability.</li>
+        <li contenteditable="true" spellcheck="false">Optimized SQL/PL/SQL queries and PostgreSQL performance, reducing API latency and database load; implemented MongoDB-based dynamic configuration and Flagsmith feature flags.</li>
+        <li contenteditable="true" spellcheck="false">Developed FX configuration and transaction reconciliation capabilities with compliance validations, supporting secure payment workflows from customer onboarding to beneficiary payouts.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <span class="company" contenteditable="true" spellcheck="false">Vasudhaika Software Pvt. Ltd. <span class="url">(kalgudi.com)</span></span>
+        <span class="dates" contenteditable="true" spellcheck="false">April 2018 – March 2021</span>
+      </div>
+      <p class="job-desc" contenteditable="true" spellcheck="false">Agritech company delivering customized white-label B2C and B2B business platforms through the Kalgudi product.</p>
+      <p class="role" contenteditable="true" spellcheck="false">Software Design Engineer</p>
+      <ul>
+        <li contenteditable="true" spellcheck="false">Migrated a Java monolith to Node.js/TypeScript microservices, improving modularity, scalability, and maintainability.</li>
+        <li contenteditable="true" spellcheck="false">Developed and published a private npm library and reusable microservice components, standardizing integrations across teams.</li>
+        <li contenteditable="true" spellcheck="false">Optimized backend data access using graph databases and Elasticsearch, enabling efficient graph queries and product search functionality.</li>
+        <li contenteditable="true" spellcheck="false">Built and scaled AWS infrastructure and implemented CI/CD pipelines aligned with Agile delivery to improve deployment reliability.</li>
+        <li contenteditable="true" spellcheck="false">Delivered end-to-end admin dashboards, analytics, product configuration, and real-time chat using Node.js, TypeScript, and Firebase; onboarded junior and experienced engineers.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 contenteditable="true" spellcheck="false">EDUCATION</h2>
+    <div class="job">
+      <div class="job-header">
+        <span class="company" contenteditable="true" spellcheck="false">GITAM University <span class="url">(gitam.edu)</span></span>
+        <span class="dates" contenteditable="true" spellcheck="false">June 2013 – May 2017</span>
+      </div>
+      <p class="role" style="font-weight:400;" contenteditable="true" spellcheck="false">Bachelor of Technology, Electronics &amp; Communication Engineering</p>
+    </div>
+  </section>
+
+</div><!-- /page -->
+
+<script>
+  var STORAGE_KEY = 'resume_v8_html';
+
+  /* On load: restore saved content if present */
+  (function () {
+    var saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      document.getElementById('resume-root').innerHTML = saved;
+      /* re-apply contenteditable since innerHTML replaces attributes */
+      makeEditable();
+    }
+  })();
+
+  /* Make every leaf text node's containing element editable */
+  function makeEditable() {
+    var selectors = [
+      'header h1', 'header .job-title', 'header .contact',
+      'section p', 'h2',
+      'td.sk-label', 'table.skills td:not(.sk-label)',
+      '.job-header .company', '.job-header .dates',
+      '.job-desc', '.role', '.job ul li'
+    ];
+    selectors.forEach(function (sel) {
+      document.querySelectorAll('#resume-root ' + sel).forEach(function (el) {
+        el.contentEditable = 'true';
+        el.spellcheck = false;
+      });
+    });
+  }
+
+  function saveEdit() {
+    /* Strip contenteditable attrs before saving so index.html renders cleanly */
+    var clone = document.getElementById('resume-root').cloneNode(true);
+    clone.querySelectorAll('[contenteditable]').forEach(function (el) {
+      el.removeAttribute('contenteditable');
+      el.removeAttribute('spellcheck');
+    });
+    localStorage.setItem(STORAGE_KEY, clone.innerHTML);
+    window.location.href = '../';
+  }
+
+  function cancelEdit() {
+    window.location.href = '../';
+  }
+
+  function downloadPDF() {
+    window.print();
+  }
+</script>
+</body>
+</html>

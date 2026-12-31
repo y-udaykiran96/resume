@@ -7,13 +7,26 @@
   <link rel="stylesheet" href="assets/resume.css">
 </head>
 <body>
-<div class="page">
 
-  <!-- ── HEADER ──────────────────────────────────────────────────── -->
+<!-- ── Toolbar ──────────────────────────────────────────────────────── -->
+<div class="toolbar">
+  <!-- Edit -->
+  <a href="edit/" title="Edit resume">
+    <svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+  </a>
+  <!-- Download / Print -->
+  <button onclick="window.print()" title="Download / Print PDF">
+    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+  </button>
+</div>
+
+<!-- ── Resume ───────────────────────────────────────────────────────── -->
+<div class="page" id="resume-root">
+
   <header>
-    <h1>UDAY KIRAN</h1>
-    <p class="job-title">SENIOR SOFTWARE ENGINEER</p>
-    <p class="contact">
+    <h1 id="r-name">UDAY KIRAN</h1>
+    <p class="job-title" id="r-title">SENIOR SOFTWARE ENGINEER</p>
+    <p class="contact" id="r-contact">
       <a href="mailto:y.udaykiran96@gmail.com">y.udaykiran96@gmail.com</a>
       <span class="sep">|</span>9491873364
       <span class="sep">|</span>Khammam, India
@@ -21,20 +34,18 @@
     </p>
   </header>
 
-  <!-- ── SUMMARY ─────────────────────────────────────────────────── -->
   <section>
     <h2>SUMMARY</h2>
-    <p>Senior Software Engineer with 8+ years of experience building scalable backend systems, distributed microservices, and cloud-native
+    <p id="r-summary">Senior Software Engineer with 8+ years of experience building scalable backend systems, distributed microservices, and cloud-native
     applications across Fintech, Cloud Security, and Agritech. Proficient in Golang, Node.js, TypeScript, AWS, and system design, with a
     strong foundation in API development, data processing, database optimization, and production reliability. Experienced in AI-assisted
     software development over the past year, integrating AI skills into the SDLC for code generation, debugging, code analysis, and
     development productivity.</p>
   </section>
 
-  <!-- ── TECHNICAL SKILLS ────────────────────────────────────────── -->
   <section>
     <h2>TECHNICAL SKILLS</h2>
-    <table class="skills">
+    <table class="skills" id="r-skills">
       <tr><td class="sk-label">Languages:</td><td>Golang, Node.js, TypeScript, Java, SQL, PL/SQL.</td></tr>
       <tr><td class="sk-label">Frameworks &amp; ORM:</td><td>GRPC, Echo, Gin, GORM, NestJS, Express, Sequelize, Spring Boot, Serverless</td></tr>
       <tr><td class="sk-label">Architectures:</td><td>Microservices, Monolithic Systems, State Machines, Real-Time Transaction Processing</td></tr>
@@ -45,11 +56,9 @@
     </table>
   </section>
 
-  <!-- ── EXPERIENCE ──────────────────────────────────────────────── -->
   <section>
     <h2>EXPERIENCE</h2>
 
-    <!-- Aqua Security -->
     <div class="job">
       <div class="job-header">
         <span class="company">Aqua Security Software Pvt. Ltd. <span class="url">(aquasec.com)</span></span>
@@ -65,7 +74,6 @@
       </ul>
     </div>
 
-    <!-- NIUM -->
     <div class="job">
       <div class="job-header">
         <span class="company">NIUM India Pvt. Ltd. <span class="url">(nium.com)</span></span>
@@ -84,7 +92,6 @@
       </ul>
     </div>
 
-    <!-- Vasudhaika -->
     <div class="job">
       <div class="job-header">
         <span class="company">Vasudhaika Software Pvt. Ltd. <span class="url">(kalgudi.com)</span></span>
@@ -102,7 +109,6 @@
     </div>
   </section>
 
-  <!-- ── EDUCATION ────────────────────────────────────────────────── -->
   <section>
     <h2>EDUCATION</h2>
     <div class="job">
@@ -114,6 +120,16 @@
     </div>
   </section>
 
-</div>
+</div><!-- /page -->
+
+<script>
+  // Restore saved content from localStorage if present
+  (function () {
+    var saved = localStorage.getItem('resume_v8_html');
+    if (saved) {
+      document.getElementById('resume-root').innerHTML = saved;
+    }
+  })();
+</script>
 </body>
 </html>
